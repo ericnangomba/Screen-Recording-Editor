@@ -1,0 +1,7 @@
+
+reflex==0.8.17
+ffmpeg-python
+mss
+sounddevice
+numpy
+pillow
